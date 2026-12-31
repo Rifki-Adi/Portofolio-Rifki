@@ -1263,7 +1263,24 @@ img {
   }
 
   .about-text-grid,
-  .details-grid {
+  .details-grid,
+  .exp-gallery {
     grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    padding: 100px 0 56px;
+  }
+
+  .section {
+    padding: 64px 0;
+  }
+
+  .contact-card {
+    padding: 22px;
+  }
+
+  .pill-nav {
+    padding: 10px 16px;
   }
 }
