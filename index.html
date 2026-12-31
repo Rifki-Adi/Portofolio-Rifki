@@ -1,0 +1,698 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portofolio Rifki Adi Nugraha — Informatics Graduate focusing on Networking, IT Support, Linux, Cloud Computing, and IoT." />
+  <title>Rifki | Portfolio</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111827'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='800' font-size='32'%3ER%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-theme="light">
+  <!-- LOADING SCREEN -->
+  <div class="loader-screen" id="loaderScreen">
+    <div class="loader-content">
+      <div class="loader-brand">Rifki</div>
+      <div class="loader-subtitle">PORTFOLIO LOADING</div>
+      <div class="loader-bar">
+        <div class="loader-progress" id="loaderProgress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING PILL NAVBAR -->
+  <header class="nav-wrapper">
+    <nav class="pill-nav">
+      <a href="#home" class="nav-logo">PORTFOLIO.</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contacts</a>
+      </div>
+      <div class="nav-right">
+        <button class="lang-toggle" id="langToggle" aria-label="Toggle language">ID</button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+            height="18">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"
+            height="18">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title">Hi, I'm <span>Rifki</span></h1>
+          <div class="hero-typing">
+            <span id="typingText"></span><span class="cursor">|</span>
+          </div>
+          <p class="hero-desc">
+            Fresh graduate S1 Teknik Informatika Universitas Ibn Khaldun Bogor (IPK 3,65) dengan latar belakang di
+            bidang teknologi informasi, khususnya jaringan komputer, infrastruktur IT, Cloud Computing (Docker), dan
+            sistem Smart Parking IoT.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-dark">
+              Explore Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="CV_ATS_RIFKI ADI NUGRAHA.pdf" download class="btn btn-outline">
+              Download CV
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="avatar-circle-wrap">
+            <div class="avatar-circle">
+              <img src="assets/foto-rifki.png" alt="Rifki Adi Nugraha" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section reveal" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">DISCOVER</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo-card">
+            <img src="assets/foto-rifki.png" alt="Rifki Adi Nugraha" />
+          </div>
+
+          <div class="about-details-col">
+            <div class="about-block" style="margin-bottom: 32px;">
+              <h3>Who Am I</h3>
+              <p>
+                Saya merupakan fresh graduate S1 Teknik Informatika Universitas Ibn Khaldun Bogor dengan IPK 3,65. Saya
+                memiliki minat untuk mengembangkan karier di bidang IT Support dan Network Engineer. Memiliki pengalaman
+                magang di PT Indocement Tunggal Prakarsa Tbk dalam monitoring CCTV, troubleshooting jaringan, serta
+                konfigurasi MikroTik The Dude untuk pemantauan perangkat jaringan kantor. Selain itu, saya berpengalaman
+                sebagai Asisten Praktikum Cloud Computing dengan keterampilan Docker, Docker Networking, Docker Compose,
+                dan virtualisasi. Saya juga memiliki pengalaman mengembangkan sistem Smart Parking berbasis IoT
+                menggunakan ESP32, MQTT, sensor, database, dan dashboard web.
+              </p>
+            </div>
+
+            <div class="personal-details">
+              <div class="personal-details-header">
+                <span class="vertical-line"></span>
+                <h3>Personal Details</h3>
+              </div>
+              <div class="details-grid">
+                <div class="detail-item">
+                  <span class="detail-label">NAME</span>
+                  <span class="detail-value">Rifki Adi Nugraha</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label">PLACE OF BIRTH</span>
+                  <span class="detail-value">Bogor, Indonesia</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label">PHONE</span>
+                  <span class="detail-value">+62 859-2189-5549</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label">GPA</span>
+                  <span class="detail-value">3.65</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label">EMAIL</span>
+                  <span class="detail-value">rifkiadinugraha04@gmail.com</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label">EDUCATION</span>
+                  <span class="detail-value">Universitas Ibn Khaldun Bogor</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE BANNER -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Hello I'm Rifki &bull; Cloud Computing &bull; IT Support &amp; Networking &bull; </span>
+        <span>Hello I'm Rifki &bull; Cloud Computing &bull; IT Support &amp; Networking &bull; </span>
+        <span>Hello I'm Rifki &bull; Cloud Computing &bull; IT Support &amp; Networking &bull; </span>
+      </div>
+    </div>
+
+    <!-- WORK EXPERIENCE SECTION -->
+    <section class="section reveal" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">CAREER PATH</span>
+          <h2 class="section-title">Work Experience</h2>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <div class="timeline-row right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">Oktober 2026 - Sekarang</span>
+              <h3 class="timeline-role">Asisten Praktikum</h3>
+              <span class="timeline-company">UNIVERSITAS IBN KHALDUN BOGOR</span>
+              <p class="timeline-desc">
+                Membimbing mahasiswa membuat dan menjalankan container pada server Ubuntu, mengajarkan cara mengakses
+                website yang berjalan di container melalui port, serta mengajarkan koneksi antar container (satu
+                container sebagai host website dan satu container sebagai database).
+              </p>
+              <div class="tech-pills">
+                <span>DOCKER</span>
+                <span>LINUX</span>
+                <span>CLOUD COMPUTING</span>
+                <span>NETWORKING</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-row left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">Juni 2025 - Juli 2025</span>
+              <h3 class="timeline-role">Technical Service Division</h3>
+              <span class="timeline-company">PT. INDOCEMENT TUNGGAL PRAKARSA TBK</span>
+              <p class="timeline-desc">
+                Melakukan monitoring status dan konektivitas CCTV, melakukan troubleshooting gangguan CCTV dan
+                konektivitas jaringan, serta membuat dan mengonfigurasi sistem monitoring jaringan menggunakan MikroTik
+                The Dude. Mempelajari infrastruktur jaringan, konfigurasi perangkat MikroTik, dan pemeliharaan perangkat
+                IT di lingkungan industri.
+              </p>
+              <div class="tech-pills">
+                <span>CCTV MONITORING</span>
+                <span>NETWORKING</span>
+                <span>TROUBLESHOOTING</span>
+                <span>IT SUPPORT</span>
+              </div>
+              <div class="exp-gallery">
+                <div class="exp-photo-item">
+                  <div class="exp-photo"><img src="assets/Indocement.jpeg" alt="Dokumentasi Indocement 1"
+                      onerror="this.style.display='none';this.parentElement.classList.add('empty')" /><span>Foto
+                      1</span>
+                  </div>
+                  <p class="exp-caption" data-caption="exp-indocement-1">Foto bersama pembimbing dan rekan magang di
+                    area PT Indocement Tunggal Prakarsa Tbk.</p>
+                </div>
+                <div class="exp-photo-item">
+                  <div class="exp-photo"><img src="assets/Indocement.jpeg" alt="Dokumentasi Indocement 2"
+                      onerror="this.style.display='none';this.parentElement.classList.add('empty')" /><span>Foto
+                      2</span>
+                  </div>
+                  <p class="exp-caption" data-caption="exp-indocement-2">Foto bersama pembimbing lapangan di ruang
+                    Technical Service Division PT Indocement Tunggal Prakarsa Tbk.</p>
+                </div>
+                <div class="exp-photo-item">
+                  <div class="exp-photo"><img src="assets/Indocement-1.jpeg" alt="Dokumentasi Indocement 3"
+                      onerror="this.style.display='none';this.parentElement.classList.add('empty')" /><span>Foto
+                      3</span>
+                  </div>
+                  <p class="exp-caption" data-caption="exp-indocement-3">Pemasangan dan crimping konektor RJ45 pada
+                    kabel LAN (UTP).</p>
+                </div>
+                <div class="exp-photo-item">
+                  <div class="exp-photo"><img src="assets/Indocement-2.jpeg" alt="Dokumentasi Indocement 4"
+                      onerror="this.style.display='none';this.parentElement.classList.add('empty')" /><span>Foto
+                      4</span>
+                  </div>
+                  <p class="exp-caption" data-caption="exp-indocement-4">Pemantauan status perangkat jaringan secara
+                    real-time menggunakan MikroTik The Dude.</p>
+                </div>
+                <div class="exp-photo-item">
+                  <div class="exp-photo"><img src="assets/Indocement-3.jpeg" alt="Dokumentasi Indocement 5"
+                      onerror="this.style.display='none';this.parentElement.classList.add('empty')" /><span>Foto
+                      5</span>
+                  </div>
+                  <p class="exp-caption" data-caption="exp-indocement-5">Proses penyambungan kabel fiber optik
+                    menggunakan mesin fusion splicer.</p>
+                </div>
+                <div class="exp-photo-item">
+                  <div class="exp-photo"><img src="assets/Indocement-4.jpeg" alt="Dokumentasi Indocement 6"
+                      onerror="this.style.display='none';this.parentElement.classList.add('empty')" /><span>Foto
+                      6</span>
+                  </div>
+                  <p class="exp-caption" data-caption="exp-indocement-6">Konfigurasi dan pengecekan perangkat MikroTik
+                    Cloud Router Switch pada rak jaringan menggunakan laptop.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK SECTION -->
+    <section class="section reveal" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">SKILLS &amp; TOOLS</span>
+          <h2 class="section-title">Skills</h2>
+        </div>
+
+        <div class="stack-groups">
+          <div class="stack-row">
+            <div class="stack-info">
+              <h3>Hard Skills &amp; Teknis</h3>
+              <p>Kemampuan teknis dalam jaringan, infrastruktur cloud, IoT, pengembangan web, dan dokumentasi.</p>
+            </div>
+            <div class="stack-cards">
+              <div class="stack-card">
+                <div class="stack-icon">🌐</div>
+                <span>Networking</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">🛠️</div>
+                <span>IT Support</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">🐧</div>
+                <span>Linux</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">🐳</div>
+                <span>Docker</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">☁️</div>
+                <span>Cloud</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">⚡</div>
+                <span>ESP32</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">🔌</div>
+                <span>Arduino IDE</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">📡</div>
+                <span>MQTT</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">🗄️</div>
+                <span>MySQL</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">💻</div>
+                <span>Web Dashboard</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">📄</div>
+                <span>Microsoft Word</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack-row">
+            <div class="stack-info">
+              <h3>Soft Skills &amp; Kebiasaan Kerja</h3>
+              <p>Sikap profesional dan kebiasaan kerja dalam menyelesaikan masalah dan berkolaborasi.</p>
+            </div>
+            <div class="stack-cards">
+              <div class="stack-card">
+                <div class="stack-icon">🧩</div>
+                <span>Problem Solving</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">🤝</div>
+                <span>Kerja Sama Tim</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">⏱️</div>
+                <span>Manajemen Waktu</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">💬</div>
+                <span>Komunikasi Baik</span>
+              </div>
+              <div class="stack-card">
+                <div class="stack-icon">🚀</div>
+                <span>Cepat Belajar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORKS SECTION -->
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">PORTFOLIO</span>
+          <h2 class="section-title">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/Hardware-1.jpeg" alt="Hardware Smart Parking Unit & Sensor" loading="lazy"
+                onerror="this.style.display='none'" />
+            </div>
+            <div class="work-body">
+              <h3>Rangkaian ESP32 &amp; Sensor IR</h3>
+              <p>Rangkaian elektronika internal pada breadboard menggunakan ESP32, step-down regulator, serta 4 sensor inframerah untuk deteksi kendaraan di setiap slot.</p>
+              <button class="btn-details" data-img="assets/Hardware-1.jpeg"
+                data-title="Hardware Smart Parking — Unit & Sensor">VIEW DETAILS</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/Hardware-2.jpeg" alt="Hardware Smart Parking Rangkaian ESP32" loading="lazy"
+                onerror="this.style.display='none'" />
+            </div>
+            <div class="work-body">
+              <h3>Gerbang Otomatis &amp; LCD</h3>
+              <p>Tampilan gerbang masuk dan keluar miniatur Smart Parking yang dilengkapi layar LCD, modul pemindai QR, serta palang pintu otomatis berbasis servo.
+              </p>
+              <button class="btn-details" data-img="assets/Hardware-2.jpeg"
+                data-title="Gerbang Otomatis &amp; LCD">VIEW DETAILS</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/Hardware-3.jpeg" alt="Hardware Smart Parking Uji Coba Sistem" loading="lazy"
+                onerror="this.style.display='none'" />
+            </div>
+            <div class="work-body">
+              <h3>Uji Coba 4 Slot &amp; Indikator LED</h3>
+              <p>Pengujian langsung 4 slot parkir yang terisi kendaraan lengkap dengan indikator lampu LED status slot dan palang pintu servo.
+              </p>
+              <button class="btn-details" data-img="assets/Hardware-3.jpeg"
+                data-title="Uji Coba 4 Slot &amp; Indikator LED">VIEW DETAILS</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/smart-parking-07.png" alt="Halaman Login Smart Parking" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Halaman Login</h3>
+              <p>Gerbang masuk pengguna dan admin menggunakan email atau nomor HP yang terdaftar.</p>
+              <button class="btn-details" data-img="assets/smart-parking-07.png" data-title="Halaman Login">VIEW
+                DETAILS</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/smart-parking-08.png" alt="Form Registrasi Akun Smart Parking" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Form Registrasi Akun</h3>
+              <p>Pendaftaran akun baru lengkap dengan nama, nomor HP, plat nomor kendaraan, dan alamat domisili.</p>
+              <button class="btn-details" data-img="assets/smart-parking-08.png" data-title="Form Registrasi Akun">VIEW
+                DETAILS</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/smart-parking-04.png" alt="Dashboard Pengguna & Menu Top Up" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Dashboard Pengguna &amp; Top Up</h3>
+              <p>Profil pengguna, saldo, menu top up saldo, stiker QR, serta status ketersediaan Slot 1–4 untuk
+                reservasi.</p>
+              <button class="btn-details" data-img="assets/smart-parking-04.png"
+                data-title="Dashboard Pengguna & Menu Top Up">VIEW DETAILS</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/smart-parking-05.png" alt="Halaman Reservasi Aktif Smart Parking" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Halaman Reservasi Aktif</h3>
+              <p>Tampilan status reservasi slot parkir pengguna yang sedang aktif beserta tombol pemesanan.</p>
+              <button class="btn-details" data-img="assets/smart-parking-05.png"
+                data-title="Halaman Reservasi Aktif">VIEW DETAILS</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/smart-parking-02.png" alt="Dashboard Admin Smart Parking" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Dashboard Admin &amp; Live Monitor</h3>
+              <p>Ringkasan total pengguna, perputaran saldo, Live Slot Monitor Auto-Sync, dan ekspor laporan Excel.</p>
+              <button class="btn-details" data-img="assets/smart-parking-02.png"
+                data-title="Dashboard Admin & Live Monitor">VIEW DETAILS</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/smart-parking-01.png" alt="Riwayat Transaksi Admin Smart Parking" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Riwayat Transaksi Admin</h3>
+              <p>Log transaksi reservasi dan status parkir pengguna secara terperinci lengkap dengan navigasi paginasi.
+              </p>
+              <button class="btn-details" data-img="assets/smart-parking-01.png"
+                data-title="Riwayat Transaksi Admin">VIEW DETAILS</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/smart-parking-06.png" alt="Daftar Pengguna Admin Smart Parking" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Daftar Pengguna (Admin)</h3>
+              <p>Direktori pengguna terdaftar beserta plat nomor, saldo, riwayat transaksi, edit, dan hapus data.</p>
+              <button class="btn-details" data-img="assets/smart-parking-06.png"
+                data-title="Daftar Pengguna (Admin)">VIEW DETAILS</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/smart-parking-03.png" alt="Kelola & Tambah Pengguna Admin" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Kelola &amp; Tambah Pengguna</h3>
+              <p>Halaman manajemen akun sisi admin beserta tombol untuk menambahkan pengguna baru secara langsung.</p>
+              <button class="btn-details" data-img="assets/smart-parking-03.png"
+                data-title="Kelola & Tambah Pengguna">VIEW DETAILS</button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section class="section reveal" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">CREDENTIALS</span>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/NetworkingBasics.jpg" alt="Networking Basics Certificate" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Networking Basics</h3>
+              <p>Cisco Networking Academy &bull; April 2026</p>
+              <a href="https://www.credly.com/badges/e2cc0485-f2d0-4963-b12e-557a43c44bdb/public_url" target="_blank"
+                rel="noopener" class="btn-details" style="text-align: center; display: block;">VIEW CREDENTIAL</a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/IoT.jpg" alt="Introduction to IoT Certificate" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Introduction to IoT</h3>
+              <p>Cisco Networking Academy &bull; Agustus 2026</p>
+              <a href="https://www.credly.com/badges/7cf6ceee-d828-4425-a505-04b15a4e9477/public_url" target="_blank"
+                rel="noopener" class="btn-details" style="text-align: center; display: block;">VIEW CREDENTIAL</a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb">
+              <img src="assets/Cyber.jpg" alt="Cybersecurity Certificate" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>Cybersecurity</h3>
+              <p>Cisco Networking Academy &bull; Credly Verified</p>
+              <a href="https://www.credly.com/badges/13dc471f-f8da-4502-8a8e-fec257a1d23d/public_url" target="_blank"
+                rel="noopener" class="btn-details" style="text-align: center; display: block;">VIEW CREDENTIAL</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section reveal" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">GET IN TOUCH</span>
+          <h2 class="section-title">Contact Me</h2>
+        </div>
+
+        <div class="contact-card">
+          <div
+            style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 20px; background: var(--surface-alt); border: 1px solid var(--border); border-radius: 14px;">
+            <div>
+              <span
+                style="display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; color: var(--text-muted); margin-bottom: 4px;"
+                id="emailCopyLabel">EMAIL</span>
+              <span style="font-size: 1.05rem; font-weight: 700; word-break: break-all;"
+                id="emailAddressText">rifkiadinugraha04@gmail.com</span>
+            </div>
+            <button type="button" id="copyEmailBtn" class="btn btn-dark"
+              style="padding: 10px 18px; font-size: 0.85rem;">Salin Email</button>
+          </div>
+          <div
+            style="margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px;">
+            <a href="https://www.linkedin.com/in/rifki-adi-nugraha-1552a5432/" target="_blank" rel="noopener"
+              class="btn btn-outline" style="justify-content: center; padding: 11px 14px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://wa.me/6285921895549" target="_blank" rel="noopener" class="btn btn-outline"
+              style="justify-content: center; padding: 11px 14px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                </path>
+              </svg>
+              WhatsApp
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-outline"
+              style="justify-content: center; padding: 11px 14px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
+              </svg>
+              Instagram
+            </a>
+            <a href="https://github.com/Rifki-Adi" target="_blank" rel="noopener" class="btn btn-outline"
+              style="justify-content: center; padding: 11px 14px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                </path>
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Rifki Adi Nugraha. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- FLOATING AI ASSISTANT -->
+  <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+    </svg>
+    <span class="ai-badge">AI</span>
+  </button>
+
+  <div class="ai-modal" id="aiModal" aria-hidden="true">
+    <div class="ai-header">
+      <div class="ai-header-info">
+        <div class="ai-avatar">AI</div>
+        <div>
+          <div class="ai-name">Rifki Assistant</div>
+          <div class="ai-status"><span class="status-dot"></span> Online</div>
+        </div>
+      </div>
+      <button class="ai-close" id="aiClose" aria-label="Close chat">✕</button>
+    </div>
+    <div class="ai-messages" id="aiMessages">
+      <div class="msg-row bot">
+        <div class="msg-bubble">
+          Halo! Saya adalah asisten AI Rifki. Ada yang bisa saya bantu terkait portofolio, pengalaman, atau project
+          Rifki?
+          <span class="msg-time">13:41</span>
+        </div>
+      </div>
+    </div>
+    <form class="ai-input-bar" id="aiForm">
+      <input type="text" id="aiInput" placeholder="Ask me anything..." autocomplete="off" />
+      <button type="submit" class="ai-send" aria-label="Send">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </form>
+  </div>
+
+  <script src="script.js?v=4"></script>
+</body>
+
+</html>
